@@ -1,0 +1,16 @@
+{
+  "status": "live_smoke_complete_manually_audited",
+  "tests_passed": 129,
+  "frozen_dataset_hash": "51a35e90c0f908ab14f059a408a3e5f9b35b73b808c7e8aefdcf0fe23a765083  exp3_frozen_dataset (sha256 of MANIFEST.sha256)",
+  "input_count": 400,
+  "actual_checkpoint_inference_tested": true,
+  "judge_audit_implemented": true,
+  "judge_audit_live_tested": true,
+  "embedding_inference_tested": true,
+  "authorized_api_budget_usd": 5,
+  "execution_order": "smoke first",
+  "api_key_available": true,
+  "live_smoke_jobs": 24,
+  "live_smoke_api_cost_usd": 0.037966533,
+  "offline_api_calls": 0
+}

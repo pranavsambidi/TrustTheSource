@@ -1,0 +1,28 @@
+{
+  "kind": "real_local_checkpoint_smoke_not_benchmark",
+  "api_calls": 0,
+  "embedding_shape": [
+    5,
+    768
+  ],
+  "trustrag_retained": 1,
+  "minicheck": {
+    "answer": "The wage threshold is $2,240.",
+    "flag": [
+      "unverifiable"
+    ],
+    "check_completed": true,
+    "claim_labels": [
+      0
+    ],
+    "support_probabilities": [
+      0.45916029810905457
+    ],
+    "warning_policy": "adapter: any unsupported answer sentence",
+    "checkpoint": "flan-t5-large"
+  },
+  "checkpoint_pins": {
+    "princeton-nlp/sup-simcse-bert-base-uncased": "2d82fab19ac3a73a20dd20333d27eb8a52d6e97f",
+    "lytang/MiniCheck-Flan-T5-Large": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3"
+  }
+}

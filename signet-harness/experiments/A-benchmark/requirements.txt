@@ -1,0 +1,8 @@
+torch
+transformers<5
+accelerate
+sentencepiece
+scikit-learn
+rouge-score
+nltk
+minicheck @ git+https://github.com/Liyan06/MiniCheck.git@b58b9fa69acbd1015ec970fa65dd752413a053d2

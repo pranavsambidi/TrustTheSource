@@ -1,0 +1,10 @@
+{
+  "TrustRAG": {
+    "url": "https://github.com/HuichiZhou/TrustRAG",
+    "commit": "11dcea0262d14b0e38e22e1d7ddce4a151e82a61"
+  },
+  "MiniCheck": {
+    "url": "https://github.com/Liyan06/MiniCheck",
+    "commit": "b58b9fa69acbd1015ec970fa65dd752413a053d2"
+  }
+}

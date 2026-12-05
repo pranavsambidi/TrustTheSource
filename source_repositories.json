@@ -1,0 +1,35 @@
+{
+  "repositories": [
+    {
+      "directory": "Team_Signet_Experiments",
+      "upstream": "https://github.com/CBRAM11/Team_Signet_Experiments.git",
+      "base_commit": "c44df248827e8bc267fbbe3435db561d42e1b178",
+      "local_changes_included": false
+    },
+    {
+      "directory": "signet-harness",
+      "upstream": "https://github.com/sibi-seeni/signet-harness.git",
+      "base_commit": "e28050d39ab3fa5aa09e75644b0d8e0c0d4b4439",
+      "local_changes_included": true
+    },
+    {
+      "directory": "trust-the-source-track2",
+      "upstream": "https://github.com/sibi-seeni/trust-the-source.git",
+      "base_commit": "ed365162fc379d76305b4b3953c21eb803584435",
+      "local_changes_included": false
+    },
+    {
+      "directory": "trust-the-source-frontend",
+      "upstream": "https://github.com/sibi-seeni/trust-the-source-frontend.git",
+      "base_commit": "0034bf372d219a0d0de8b29395ce5d31f4a62b80",
+      "local_changes_included": false
+    }
+  ],
+  "omitted_categories": [
+    "credentials and local environment files",
+    "model weights and package caches",
+    "duplicate ZIP bundles",
+    "virtual environments and compiled files",
+    "nested Git histories"
+  ]
+}
